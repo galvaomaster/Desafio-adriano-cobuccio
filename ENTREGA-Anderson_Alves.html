@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ENTREGA-Anderson_Alves.md</title>
+<meta http-equiv="Content-type" content="text/html;charset=UTF-8">
+
+<style>
+/* https://github.com/microsoft/vscode/blob/master/extensions/markdown-language-features/media/markdown.css */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+body {
+	font-family: var(--vscode-markdown-font-family, -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif);
+	font-size: var(--vscode-markdown-font-size, 14px);
+	padding: 0 26px;
+	line-height: var(--vscode-markdown-line-height, 22px);
+	word-wrap: break-word;
+}
+
+#code-csp-warning {
+	position: fixed;
+	top: 0;
+	right: 0;
+	color: white;
+	margin: 16px;
+	text-align: center;
+	font-size: 12px;
+	font-family: sans-serif;
+	background-color:#444444;
+	cursor: pointer;
+	padding: 6px;
+	box-shadow: 1px 1px 1px rgba(0,0,0,.25);
+}
+
+#code-csp-warning:hover {
+	text-decoration: none;
+	background-color:#007acc;
+	box-shadow: 2px 2px 2px rgba(0,0,0,.25);
+}
+
+body.scrollBeyondLastLine {
+	margin-bottom: calc(100vh - 22px);
+}
+
+body.showEditorSelection .code-line {
+	position: relative;
+}
+
+body.showEditorSelection .code-active-line:before,
+body.showEditorSelection .code-line:hover:before {
+	content: "";
+	display: block;
+	position: absolute;
+	top: 0;
+	left: -12px;
+	height: 100%;
+}
+
+body.showEditorSelection li.code-active-line:before,
+body.showEditorSelection li.code-line:hover:before {
+	left: -30px;
+}
+
+.vscode-light.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.15);
+}
+
+.vscode-light.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(0, 0, 0, 0.40);
+}
+
+.vscode-light.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-dark.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.4);
+}
+
+.vscode-dark.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 255, 255, 0.60);
+}
+
+.vscode-dark.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+.vscode-high-contrast.showEditorSelection .code-active-line:before {
+	border-left: 3px solid rgba(255, 160, 0, 0.7);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line:hover:before {
+	border-left: 3px solid rgba(255, 160, 0, 1);
+}
+
+.vscode-high-contrast.showEditorSelection .code-line .code-line:hover:before {
+	border-left: none;
+}
+
+img {
+	max-width: 100%;
+	max-height: 100%;
+}
+
+a {
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+select:focus,
+textarea:focus {
+	outline: 1px solid -webkit-focus-ring-color;
+	outline-offset: -1px;
+}
+
+hr {
+	border: 0;
+	height: 2px;
+	border-bottom: 2px solid;
+}
+
+h1 {
+	padding-bottom: 0.3em;
+	line-height: 1.2;
+	border-bottom-width: 1px;
+	border-bottom-style: solid;
+}
+
+h1, h2, h3 {
+	font-weight: normal;
+}
+
+table {
+	border-collapse: collapse;
+}
+
+table > thead > tr > th {
+	text-align: left;
+	border-bottom: 1px solid;
+}
+
+table > thead > tr > th,
+table > thead > tr > td,
+table > tbody > tr > th,
+table > tbody > tr > td {
+	padding: 5px 10px;
+}
+
+table > tbody > tr + tr > td {
+	border-top: 1px solid;
+}
+
+blockquote {
+	margin: 0 7px 0 5px;
+	padding: 0 16px 0 10px;
+	border-left-width: 5px;
+	border-left-style: solid;
+}
+
+code {
+	font-family: Menlo, Monaco, Consolas, "Droid Sans Mono", "Courier New", monospace, "Droid Sans Fallback";
+	font-size: 1em;
+	line-height: 1.357em;
+}
+
+body.wordWrap pre {
+	white-space: pre-wrap;
+}
+
+pre:not(.hljs),
+pre.hljs code > div {
+	padding: 16px;
+	border-radius: 3px;
+	overflow: auto;
+}
+
+pre code {
+	color: var(--vscode-editor-foreground);
+	tab-size: 4;
+}
+
+/** Theming */
+
+.vscode-light pre {
+	background-color: rgba(220, 220, 220, 0.4);
+}
+
+.vscode-dark pre {
+	background-color: rgba(10, 10, 10, 0.4);
+}
+
+.vscode-high-contrast pre {
+	background-color: rgb(0, 0, 0);
+}
+
+.vscode-high-contrast h1 {
+	border-color: rgb(0, 0, 0);
+}
+
+.vscode-light table > thead > tr > th {
+	border-color: rgba(0, 0, 0, 0.69);
+}
+
+.vscode-dark table > thead > tr > th {
+	border-color: rgba(255, 255, 255, 0.69);
+}
+
+.vscode-light h1,
+.vscode-light hr,
+.vscode-light table > tbody > tr + tr > td {
+	border-color: rgba(0, 0, 0, 0.18);
+}
+
+.vscode-dark h1,
+.vscode-dark hr,
+.vscode-dark table > tbody > tr + tr > td {
+	border-color: rgba(255, 255, 255, 0.18);
+}
+
+</style>
+
+<style>
+/* Tomorrow Theme */
+/* http://jmblog.github.com/color-themes-for-google-code-highlightjs */
+/* Original theme - https://github.com/chriskempson/tomorrow-theme */
+
+/* Tomorrow Comment */
+.hljs-comment,
+.hljs-quote {
+	color: #8e908c;
+}
+
+/* Tomorrow Red */
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag,
+.hljs-name,
+.hljs-selector-id,
+.hljs-selector-class,
+.hljs-regexp,
+.hljs-deletion {
+	color: #c82829;
+}
+
+/* Tomorrow Orange */
+.hljs-number,
+.hljs-built_in,
+.hljs-builtin-name,
+.hljs-literal,
+.hljs-type,
+.hljs-params,
+.hljs-meta,
+.hljs-link {
+	color: #f5871f;
+}
+
+/* Tomorrow Yellow */
+.hljs-attribute {
+	color: #eab700;
+}
+
+/* Tomorrow Green */
+.hljs-string,
+.hljs-symbol,
+.hljs-bullet,
+.hljs-addition {
+	color: #718c00;
+}
+
+/* Tomorrow Blue */
+.hljs-title,
+.hljs-section {
+	color: #4271ae;
+}
+
+/* Tomorrow Purple */
+.hljs-keyword,
+.hljs-selector-tag {
+	color: #8959a8;
+}
+
+.hljs {
+	display: block;
+	overflow-x: auto;
+	color: #4d4d4c;
+	padding: 0.5em;
+}
+
+.hljs-emphasis {
+	font-style: italic;
+}
+
+.hljs-strong {
+	font-weight: bold;
+}
+</style>
+
+<style>
+/*
+ * Markdown PDF CSS
+ */
+
+ body {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe WPC", "Segoe UI", "Ubuntu", "Droid Sans", sans-serif, "Meiryo";
+	padding: 0 12px;
+}
+
+pre {
+	background-color: #f8f8f8;
+	border: 1px solid #cccccc;
+	border-radius: 3px;
+	overflow-x: auto;
+	white-space: pre-wrap;
+	overflow-wrap: break-word;
+}
+
+pre:not(.hljs) {
+	padding: 23px;
+	line-height: 19px;
+}
+
+blockquote {
+	background: rgba(127, 127, 127, 0.1);
+	border-color: rgba(0, 122, 204, 0.5);
+}
+
+.emoji {
+	height: 1.4em;
+}
+
+code {
+	font-size: 14px;
+	line-height: 19px;
+}
+
+/* for inline code */
+:not(pre):not(.hljs) > code {
+	color: #C9AE75; /* Change the old color so it seems less like an error */
+	font-size: inherit;
+}
+
+/* Page Break : use <div class="page"/> to insert page break
+-------------------------------------------------------- */
+.page {
+	page-break-after: always;
+}
+
+</style>
+
+<script src="https://unpkg.com/mermaid/dist/mermaid.min.js"></script>
+</head>
+<body>
+  <script>
+    mermaid.initialize({
+      startOnLoad: true,
+      theme: document.body.classList.contains('vscode-dark') || document.body.classList.contains('vscode-high-contrast')
+          ? 'dark'
+          : 'default'
+    });
+  </script>
+<h1 id="%F0%9F%93%8B-documento-de-testes-explorat%C3%B3rios---bolt">📋 Documento de Testes Exploratórios - Bolt</h1>
+<h2 id="%F0%9F%94%8E-contexto">🔎 Contexto</h2>
+<ul>
+<li><strong>Aplicação:</strong> <a href="https://bolt.com.br">https://bolt.com.br</a></li>
+<li><strong>Área em foco:</strong> Institucional (rodapé/menu)</li>
+<li><strong>Data:</strong> 17/09/2025</li>
+<li><strong>Testador:</strong> Anderson Jose Galvao Alves</li>
+<li><strong>Objetivo:</strong> Realizar a navegação pela sessão institucional, que se encontra no rodapé da página WEB da Bolt. Para garantir que os links que servem para, informar e instruir clientes e colaboradoreso possam funcionar conforme o esperado.</li>
+</ul>
+<hr>
+<pre class="hljs"><code><div><span class="hljs-keyword">Feature</span>: Navegação pelo institucional (rodapé)
+
+  <span class="hljs-keyword">Scenario</span> 1: Redirecionar para informativo da “BoltCard” ao clicar em Sobre a Bolt
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicar no link do rodapé <span class="hljs-string">"Sobre a Bolt"</span> 
+    <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para o informativo da <span class="hljs-string">"BoltCard"</span>
+
+ 
+  <span class="hljs-keyword">Scenario</span> 2: Redirecionar para a página do “Grupo Adriano Cobuccio”
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicar no link do rodapé <span class="hljs-string">"Grupo Adriano Cobuccio"</span>
+    <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para a página do <span class="hljs-string">"Grupo Adriano Cobuccio"</span>
+
+  <span class="hljs-keyword">Scenario</span> 3: Iniciar atendimento online 
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicar no link do rodapé <span class="hljs-string">"Atendimento online"</span>
+    <span class="hljs-keyword">Then</span> o sistema deve iniciar o atendimento com o suporte <span class="hljs-string">"Bolt"</span>
+
+  <span class="hljs-keyword">Scenario</span> 4 : Redirecionar para guia <span class="hljs-string">"Fale conosco"</span> ao clicar em Ouvidoria
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicarno link do rodapé <span class="hljs-string">"Ouvidoria"</span>
+    <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para a guia <span class="hljs-string">"Fale conosco"</span>
+    <span class="hljs-keyword">And</span> todos os meios de contato da guia devem iniciar atendimento ao cliente Bolt
+
+  <span class="hljs-keyword">Scenario</span> 4: Contato direciona para atendimento ao cliente semelhante a Ouvidoria
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicar link do rodapé <span class="hljs-string">"Contato"</span>
+   <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para a guia <span class="hljs-string">"Fale conosco"</span>
+    <span class="hljs-keyword">And</span> todos os meios de contato da guia devem iniciar atendimento ao cliente Bolt
+
+  <span class="hljs-keyword">Scenario</span> 5: Redirecionar para a página da “Política de Segurança Cibernético”
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicar link do rodapé <span class="hljs-string">"Política de Segurança Cibernético"</span>
+    <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para a página da <span class="hljs-string">"Política de Segurança Cibernético"</span>
+    <span class="hljs-keyword">And</span> deve ser possível visualizar o PDF da “Política de Segurança Cibernético”
+
+  <span class="hljs-keyword">Scenario</span> 6: Redirecionar para a página da “Política e Normas Internas de PLD”
+    <span class="hljs-keyword">Given</span> o usuário esteja na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clicar link do rodapé <span class="hljs-string">"Política e Normas Internas de PLD"</span>
+    <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para a página da <span class="hljs-string">"Política e Normas Internas de PLD"</span>
+    <span class="hljs-keyword">And</span> deve ser possível visualizar o PDF da “Política e Normas Internas de PLD”
+</div></code></pre>
+<hr>
+<h2 id="%F0%9F%93%9D-abordagem-de-cen%C3%A1rio-outline">📝 Abordagem de Cenário Outline</h2>
+<p>O cenário de teste abaixo utiliza a abordagem <em>Scenario Outline</em> do Gherkin validando o redirecionamento funcional dos itens. Essa estrutura permite validar múltiplos links de forma parametrizada,tornando a escrita e manutenção dos casos de testes mais ágil. .</p>
+<pre class="hljs"><code><div><span class="hljs-keyword">Scenario</span> <span class="hljs-keyword">Outline</span>: Verificar redirecionamento funcional dos itens institucionais
+    <span class="hljs-keyword">Given</span> o usuário está na página institucional da Bolt
+    <span class="hljs-keyword">When</span> o usuário clica no link do rodapé <span class="hljs-variable">&lt;link_nome&gt;</span>
+    <span class="hljs-keyword">Then</span> o usuário deve ser redirecionado para <span class="hljs-variable">&lt;pagina_destino&gt;</span>
+    <span class="hljs-keyword">And</span> a funcionalidade esperada é <span class="hljs-variable">&lt;funcionalidade&gt;</span>
+
+    <span class="hljs-keyword">Examples</span>:
+        |<span class="hljs-string"> link_nome                          </span>|<span class="hljs-string"> pagina_destino                </span>|<span class="hljs-string"> funcionalidade                                           </span>|
+        |<span class="hljs-string"> Sobre a Bolt                      </span>|<span class="hljs-string"> Informativo BoltCard          </span>|<span class="hljs-string"> Visualização do conteúdo do BoltCard                    </span>|
+        |<span class="hljs-string"> Grupo Adriano Cobuccio             </span>|<span class="hljs-string"> Grupo Adriano Cobuccio        </span>|<span class="hljs-string"> Informações do grupo                                     </span>|
+        |<span class="hljs-string"> Atendimento online                 </span>|<span class="hljs-string"> Suporte Bolt                  </span>|<span class="hljs-string"> Início do atendimento online                            </span>|
+        |<span class="hljs-string"> Ouvidoria                          </span>|<span class="hljs-string"> Fale conosco                  </span>|<span class="hljs-string"> Contato do cliente                                      </span>|
+        |<span class="hljs-string"> Contato                            </span>|<span class="hljs-string"> Fale conosco                  </span>|<span class="hljs-string"> Contato do cliente                                      </span>|
+        |<span class="hljs-string"> Política de Segurança Cibernético  </span>|<span class="hljs-string"> Política de Segurança         </span>|<span class="hljs-string"> Acesso ao PDF da política                               </span>|
+        |<span class="hljs-string"> Política e Normas Internas de PLD  </span>|<span class="hljs-string"> Política de PLD               </span>|<span class="hljs-string"> Acesso ao PDF da política                               </span>|
+</div></code></pre>
+<hr>
+<h2 id="%F0%9F%93%8C-recomenda%C3%A7%C3%B5es-de-ajustes">📌 Recomendações de ajustes</h2>
+<ol>
+<li>Corrigir redirecionamento do link &quot;Sobre a Bolt&quot; para o BoltCard.</li>
+<li>Ajustar a url do link &quot;Atendimento online&quot;</li>
+<li>Ajustar o redirecionamento dos links &quot;Ouvidoria&quot; e &quot;Contato&quot;, para que o cliente Bolt consiga abrir chat ou uma forma de comunicação.</li>
+<li>Ajustar o redirecionamento dos PDFs  nos links de &quot;Política de Segurança Cibernético&quot; e &quot;Política e Normas Internas de PLD&quot;</li>
+</ol>
+<h2 id="%F0%9F%93%82-evid%C3%AAncias">📂 Evidências</h2>
+<p>As evidências dos testes realizados estão disponíveis na pasta <code>evidencias</code>. Abaixo segue a relação dos arquivos presentes:</p>
+<video width="320" height="240" controls>
+  <source src="testes-exploratorio.mp4" type="video/mp4">
+</video>
+
+</body>
+</html>
